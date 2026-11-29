@@ -1931,3 +1931,7 @@ Draw,Date,Letter,Numbers...
 3354,2026-Nov-23 Monday,I,08,19,48,58
 3355,2026-Nov-24 Tuesday,J,07,21,22,59
 3356,2026-Nov-25 Wednesday,B,18,43,52,65
+3357,2026-Nov-26 Thursday,C,22,26,34,60
+3358,2026-Nov-27 Friday,Y,03,06,42,54
+3359,2026-Nov-28 Saturday,Z,26,44,64,78
+3360,2026-Nov-29 Sunday,N,11,31,47,54

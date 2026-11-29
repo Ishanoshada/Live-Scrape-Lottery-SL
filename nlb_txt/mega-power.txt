@@ -411,3 +411,7 @@ Draw,Date,Letter,Numbers...
 2728,Monday November 23, 2026,A,20,02,48,71,79
 2729,Tuesday November 24, 2026,Q,13,39,57,68,73
 2730,Wednesday November 25, 2026,Q,17,06,17,64,77
+2731,Thursday November 26, 2026,D,11,30,42,51,78
+2732,Friday November 27, 2026,X,23,5,21,28,54
+2733,Saturday November 28, 2026,I,16,09,21,61,76
+2734,Sunday November 29, 2026,L,01,07,44,69,74

@@ -411,3 +411,7 @@ Draw,Date,Letter,Numbers...
 0496,Monday November 23, 2026,,04,06,26,0,7,7,7,7,7,7
 0497,Tuesday November 24, 2026,,3,11,56,5,6,8,2,6,8,2
 0498,Wednesday November 25, 2026,,27,52,62,8,5,3,3,5,3,3
+0499,Thursday November 26, 2026,,7,52,64,1,5,8,6,5,8,6
+0500,Friday November 27, 2026,,27,28,50,0,2,9,8,2,9,8
+0501,Saturday November 28, 2026,,15,26,67,4,1,2,1,1,2,1
+0502,Sunday November 29, 2026,,24,60,67,9,7,1,6,7,1,6

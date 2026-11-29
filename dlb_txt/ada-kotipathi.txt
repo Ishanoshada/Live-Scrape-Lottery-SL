@@ -1930,3 +1930,7 @@ Draw,Date,Letter,Numbers...
 3180,2026-Nov-23 Monday,J,13,42,65,73
 3181,2026-Nov-24 Tuesday,V,03,23,36,66
 3182,2026-Nov-25 Wednesday,Y,23,30,37,54
+3183,2026-Nov-26 Thursday,T,23,36,60,73
+3184,2026-Nov-27 Friday,D,17,19,51,67
+3185,2026-Nov-28 Saturday,K,07,27,36,51
+3186,2026-Nov-29 Sunday,O,02,45,65,73

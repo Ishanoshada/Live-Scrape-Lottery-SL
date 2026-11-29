@@ -93,42 +93,42 @@ Developed and maintained by **Ishan Oshada**.
 
 ## 📊 Data Summary
 
-> **Last Updated (Sri Lanka Time):** `2026-11-26 06:36:16 AM`
+> **Last Updated (Sri Lanka Time):** `2026-11-30 04:48:07 AM`
 
 ### National Lottery Board (NLB)
 | Lottery Name | File Link | Data Length | File Size |
 | :--- | :--- | :--- | :--- |
-| Ada Sampatha | [ada-sampatha.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/nlb_txt/ada-sampatha.txt) | 405 Rows | 19.59 KB |
-| Ayubo | [ayubo.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/nlb_txt/ayubo.txt) | 45 Rows | 1.85 KB |
-| Dhana Nidhanaya | [dhana-nidhanaya.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/nlb_txt/dhana-nidhanaya.txt) | 413 Rows | 17.73 KB |
-| Govisetha | [govisetha.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/nlb_txt/govisetha.txt) | 412 Rows | 17.49 KB |
-| Handahana | [handahana.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/nlb_txt/handahana.txt) | 412 Rows | 17.05 KB |
+| Ada Sampatha | [ada-sampatha.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/nlb_txt/ada-sampatha.txt) | 409 Rows | 19.79 KB |
+| Ayubo | [ayubo.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/nlb_txt/ayubo.txt) | 49 Rows | 2.01 KB |
+| Dhana Nidhanaya | [dhana-nidhanaya.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/nlb_txt/dhana-nidhanaya.txt) | 417 Rows | 17.90 KB |
+| Govisetha | [govisetha.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/nlb_txt/govisetha.txt) | 416 Rows | 17.67 KB |
+| Handahana | [handahana.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/nlb_txt/handahana.txt) | 416 Rows | 17.23 KB |
 | Lucky 7 | [lucky-7.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/nlb_txt/lucky-7.txt) | 0 Rows | 28 Bytes |
-| Mahajana Sampatha | [mahajana-sampatha.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/nlb_txt/mahajana-sampatha.txt) | 412 Rows | 17.56 KB |
-| Mega Power | [mega-power.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/nlb_txt/mega-power.txt) | 412 Rows | 18.68 KB |
-| Nlb Jaya | [nlb-jaya.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/nlb_txt/nlb-jaya.txt) | 403 Rows | 15.76 KB |
+| Mahajana Sampatha | [mahajana-sampatha.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/nlb_txt/mahajana-sampatha.txt) | 416 Rows | 17.74 KB |
+| Mega Power | [mega-power.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/nlb_txt/mega-power.txt) | 416 Rows | 18.86 KB |
+| Nlb Jaya | [nlb-jaya.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/nlb_txt/nlb-jaya.txt) | 407 Rows | 15.92 KB |
 | Samurdhi Scratch Lottery | [samurdhi-scratch-lottery.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/nlb_txt/samurdhi-scratch-lottery.txt) | 0 Rows | 28 Bytes |
 | Sevana Scratch Lottery | [sevana-scratch-lottery.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/nlb_txt/sevana-scratch-lottery.txt) | 0 Rows | 28 Bytes |
-| Suba Dawasak | [suba-dawasak.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/nlb_txt/suba-dawasak.txt) | 412 Rows | 18.86 KB |
+| Suba Dawasak | [suba-dawasak.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/nlb_txt/suba-dawasak.txt) | 416 Rows | 19.08 KB |
 
 ### Development Lottery Board (DLB)
 | Lottery Name | File Link | Data Length | File Size |
 | :--- | :--- | :--- | :--- |
-| Ada Kotipathi | [ada-kotipathi.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/dlb_txt/ada-kotipathi.txt) | 1931 Rows | 73.85 KB |
+| Ada Kotipathi | [ada-kotipathi.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/dlb_txt/ada-kotipathi.txt) | 1935 Rows | 74.00 KB |
 | Jaya Sampatha | [jaya-sampatha.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/dlb_txt/jaya-sampatha.txt) | 0 Rows | 28 Bytes |
 | Jayoda | [jayoda.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/dlb_txt/jayoda.txt) | 427 Rows | 16.50 KB |
-| Kapruka | [kapruka.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/dlb_txt/kapruka.txt) | 1819 Rows | 74.35 KB |
-| Lagna Wasana | [lagna-wasana.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/dlb_txt/lagna-wasana.txt) | 1938 Rows | 72.22 KB |
-| Sasiri | [sasiri.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/dlb_txt/sasiri.txt) | 1116 Rows | 37.08 KB |
+| Kapruka | [kapruka.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/dlb_txt/kapruka.txt) | 1823 Rows | 74.52 KB |
+| Lagna Wasana | [lagna-wasana.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/dlb_txt/lagna-wasana.txt) | 1942 Rows | 72.37 KB |
+| Sasiri | [sasiri.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/dlb_txt/sasiri.txt) | 1120 Rows | 37.22 KB |
 | Shanida | [shanida.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/dlb_txt/shanida.txt) | 0 Rows | 28 Bytes |
-| Super Ball | [super-ball.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/dlb_txt/super-ball.txt) | 1932 Rows | 73.89 KB |
-| Supiri Dhana Sampatha | [supiri-dhana-sampatha.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/dlb_txt/supiri-dhana-sampatha.txt) | 1090 Rows | 40.62 KB |
+| Super Ball | [super-ball.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/dlb_txt/super-ball.txt) | 1936 Rows | 74.04 KB |
+| Supiri Dhana Sampatha | [supiri-dhana-sampatha.txt](https://github.com/Ishanoshada/Live-Scrape-Lottery-SL/blob/main/dlb_txt/supiri-dhana-sampatha.txt) | 1094 Rows | 40.77 KB |
 
 ---
 
 ## 📈 Lottery Data Analytic Report
 
-> **Analytic Report Last Updated:** `2026-11-26 06:36:16 AM` (Sri Lanka Time)
+> **Analytic Report Last Updated:** `2026-11-30 04:48:07 AM` (Sri Lanka Time)
 >
 > *This table is auto-generated based on the current dataset. It displays the top 5 most frequently drawn numbers and letters (Hits / Total Draws).*
 
@@ -136,25 +136,25 @@ Developed and maintained by **Ishan Oshada**.
 
 | Lottery Name | 🔥 Top 5 Numbers (Hits/Total) | 🔠 Top 5 Letters (Hits/Total) |
 | :--- | :--- | :--- |
-| **Ada Sampatha** | **2** (147/405)<br>**6** (146/405)<br>**8** (143/405)<br>**3** (141/405)<br>**5** (141/405) | **D** (27/405)<br>**G** (25/405)<br>**N** (23/405)<br>**J** (23/405)<br>**Q** (22/405) |
-| **Ayubo** | **8** (21/45)<br>**9** (20/45)<br>**5** (19/45)<br>**7** (19/45)<br>**0** (15/45) | **U** (4/45)<br>**Z** (3/45)<br>**T** (3/45)<br>**I** (3/45)<br>**K** (2/45) |
-| **Dhana Nidhanaya** | **9** (35/413)<br>**4** (31/413)<br>**7** (31/413)<br>**19** (31/413)<br>**80** (29/413) | **U** (24/413)<br>**W** (22/413)<br>**M** (21/413)<br>**Z** (20/413)<br>**F** (20/413) |
-| **Govisetha** | **55** (32/412)<br>**10** (29/412)<br>**32** (27/412)<br>**44** (27/412)<br>**45** (27/412) | **P** (21/412)<br>**I** (20/412)<br>**A** (19/412)<br>**W** (19/412)<br>**C** (19/412) |
-| **Handahana** | **58** (37/412)<br>**55** (37/412)<br>**6** (37/412)<br>**11** (34/412)<br>**53** (33/412) | N/A |
-| **Mahajana Sampatha** | **2** (204/412)<br>**1** (204/412)<br>**8** (198/412)<br>**5** (198/412)<br>**3** (197/412) | **D** (27/412)<br>**G** (25/412)<br>**J** (23/412)<br>**N** (22/412)<br>**Q** (22/412) |
-| **Mega Power** | **13** (47/412)<br>**11** (44/412)<br>**3** (42/412)<br>**26** (42/412)<br>**4** (41/412) | **U** (27/412)<br>**V** (24/412)<br>**T** (23/412)<br>**K** (20/412)<br>**J** (20/412) |
-| **Nlb Jaya** | **5** (170/403)<br>**6** (153/403)<br>**2** (153/403)<br>**0** (151/403)<br>**3** (149/403) | **G** (24/403)<br>**T** (23/403)<br>**O** (23/403)<br>**I** (22/403)<br>**P** (19/403) |
-| **Suba Dawasak** | **4** (158/412)<br>**3** (147/412)<br>**1** (143/412)<br>**2** (143/412)<br>**9** (142/412) | N/A |
+| **Ada Sampatha** | **2** (148/409)<br>**6** (147/409)<br>**5** (144/409)<br>**8** (144/409)<br>**3** (143/409) | **D** (27/409)<br>**G** (26/409)<br>**N** (23/409)<br>**J** (23/409)<br>**Q** (22/409) |
+| **Ayubo** | **8** (22/49)<br>**9** (21/49)<br>**5** (20/49)<br>**7** (19/49)<br>**0** (16/49) | **T** (4/49)<br>**U** (4/49)<br>**A** (3/49)<br>**Z** (3/49)<br>**I** (3/49) |
+| **Dhana Nidhanaya** | **9** (36/417)<br>**4** (31/417)<br>**7** (31/417)<br>**19** (31/417)<br>**80** (30/417) | **U** (24/417)<br>**W** (22/417)<br>**M** (21/417)<br>**Z** (20/417)<br>**F** (20/417) |
+| **Govisetha** | **55** (32/416)<br>**10** (29/416)<br>**29** (28/416)<br>**60** (27/416)<br>**32** (27/416) | **P** (21/416)<br>**I** (21/416)<br>**A** (19/416)<br>**W** (19/416)<br>**C** (19/416) |
+| **Handahana** | **58** (37/416)<br>**55** (37/416)<br>**6** (37/416)<br>**11** (34/416)<br>**53** (34/416) | N/A |
+| **Mahajana Sampatha** | **2** (205/416)<br>**1** (205/416)<br>**5** (201/416)<br>**8** (200/416)<br>**3** (199/416) | **D** (27/416)<br>**G** (26/416)<br>**J** (23/416)<br>**N** (22/416)<br>**Q** (22/416) |
+| **Mega Power** | **13** (47/416)<br>**11** (45/416)<br>**3** (42/416)<br>**26** (42/416)<br>**4** (41/416) | **U** (27/416)<br>**V** (24/416)<br>**T** (23/416)<br>**K** (20/416)<br>**J** (20/416) |
+| **Nlb Jaya** | **5** (171/407)<br>**6** (157/407)<br>**2** (155/407)<br>**0** (153/407)<br>**3** (150/407) | **T** (24/407)<br>**G** (24/407)<br>**O** (23/407)<br>**I** (22/407)<br>**P** (19/407) |
+| **Suba Dawasak** | **4** (159/416)<br>**3** (147/416)<br>**1** (146/416)<br>**2** (145/416)<br>**9** (144/416) | N/A |
 
 ### 🏢 Development Lottery Board (DLB)
 
 | Lottery Name | 🔥 Top 5 Numbers (Hits/Total) | 🔠 Top 5 Letters (Hits/Total) |
 | :--- | :--- | :--- |
-| **Ada Kotipathi** | **9** (129/1931)<br>**20** (127/1931)<br>**57** (126/1931)<br>**29** (120/1931)<br>**13** (120/1931) | **B** (91/1931)<br>**R** (87/1931)<br>**M** (85/1931)<br>**P** (84/1931)<br>**N** (84/1931) |
+| **Ada Kotipathi** | **9** (129/1935)<br>**20** (127/1935)<br>**57** (126/1935)<br>**29** (120/1935)<br>**13** (120/1935) | **B** (91/1935)<br>**R** (87/1935)<br>**M** (85/1935)<br>**P** (84/1935)<br>**N** (84/1935) |
 | **Jayoda** | **30** (37/427)<br>**3** (32/427)<br>**16** (32/427)<br>**59** (31/427)<br>**64** (31/427) | **G** (26/427)<br>**C** (21/427)<br>**Y** (21/427)<br>**F** (21/427)<br>**U** (20/427) |
-| **Kapruka** | **28** (167/1819)<br>**21** (154/1819)<br>**10** (152/1819)<br>**16** (150/1819)<br>**15** (150/1819) | **H** (90/1819)<br>**U** (82/1819)<br>**M** (80/1819)<br>**S** (77/1819)<br>**X** (77/1819) |
-| **Lagna Wasana** | **23** (147/1938)<br>**5** (145/1938)<br>**39** (143/1938)<br>**36** (143/1938)<br>**25** (143/1938) | N/A |
-| **Sasiri** | **9** (87/1116)<br>**20** (84/1116)<br>**19** (83/1116)<br>**22** (82/1116)<br>**26** (79/1116) | N/A |
-| **Super Ball** | **52** (117/1932)<br>**9** (116/1932)<br>**45** (116/1932)<br>**74** (115/1932)<br>**3** (114/1932) | **I** (97/1932)<br>**V** (86/1932)<br>**T** (86/1932)<br>**A** (85/1932)<br>**D** (84/1932) |
-| **Supiri Dhana Sampatha** | **0** (549/1090)<br>**3** (540/1090)<br>**2** (539/1090)<br>**7** (532/1090)<br>**5** (515/1090) | **V** (58/1090)<br>**K** (54/1090)<br>**S** (51/1090)<br>**T** (51/1090)<br>**A** (49/1090) |
+| **Kapruka** | **28** (167/1823)<br>**21** (155/1823)<br>**16** (152/1823)<br>**10** (152/1823)<br>**15** (151/1823) | **H** (90/1823)<br>**U** (82/1823)<br>**M** (80/1823)<br>**G** (78/1823)<br>**S** (77/1823) |
+| **Lagna Wasana** | **23** (147/1942)<br>**5** (145/1942)<br>**39** (143/1942)<br>**36** (143/1942)<br>**25** (143/1942) | N/A |
+| **Sasiri** | **9** (87/1120)<br>**20** (85/1120)<br>**19** (83/1120)<br>**22** (82/1120)<br>**26** (79/1120) | N/A |
+| **Super Ball** | **52** (117/1936)<br>**9** (116/1936)<br>**45** (116/1936)<br>**3** (115/1936)<br>**74** (115/1936) | **I** (97/1936)<br>**V** (86/1936)<br>**T** (86/1936)<br>**A** (85/1936)<br>**D** (84/1936) |
+| **Supiri Dhana Sampatha** | **0** (550/1094)<br>**2** (542/1094)<br>**3** (541/1094)<br>**7** (535/1094)<br>**5** (517/1094) | **V** (58/1094)<br>**K** (54/1094)<br>**S** (52/1094)<br>**T** (51/1094)<br>**G** (49/1094) |
 

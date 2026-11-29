@@ -1115,3 +1115,7 @@ Draw,Date,Letter,Numbers...
 1184,2026-Nov-23 Monday,,10,22,46
 1185,2026-Nov-24 Tuesday,,08,18,32
 1186,2026-Nov-25 Wednesday,,10,15,16
+1187,2026-Nov-26 Thursday,,04,12,33
+1188,2026-Nov-27 Friday,,13,17,36
+1189,2026-Nov-28 Saturday,,04,20,46
+1190,2026-Nov-29 Sunday,,13,28,50
