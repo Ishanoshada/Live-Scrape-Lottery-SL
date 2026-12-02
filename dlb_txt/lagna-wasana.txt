@@ -1941,3 +1941,5 @@ Draw,Date,Letter,Numbers...
 5070,2026-Nov-27 Friday,,34,41,44,58
 5071,2026-Nov-28 Saturday,,14,43,55,60
 5072,2026-Nov-29 Sunday,,12,17,31,52
+5073,2026-Nov-30 Monday,,07,23,27,41
+5074,2026-Dec-01 Tuesday,,06,14,20,29

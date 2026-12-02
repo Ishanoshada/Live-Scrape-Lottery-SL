@@ -1822,3 +1822,5 @@ Draw,Date,Letter,Numbers...
 2534,2026-Nov-27 Friday,G,29,47,53,73,31
 2535,2026-Nov-28 Saturday,G,16,18,21,41,38
 2536,2026-Nov-29 Sunday,L,16,36,57,68,05
+2537,2026-Nov-30 Monday,J,01,06,54,58,12
+2538,2026-Dec-01 Tuesday,P,04,61,74,75,13

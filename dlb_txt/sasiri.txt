@@ -1119,3 +1119,5 @@ Draw,Date,Letter,Numbers...
 1188,2026-Nov-27 Friday,,13,17,36
 1189,2026-Nov-28 Saturday,,04,20,46
 1190,2026-Nov-29 Sunday,,13,28,50
+1191,2026-Nov-30 Monday,,06,43,49
+1192,2026-Dec-01 Tuesday,,04,40,49

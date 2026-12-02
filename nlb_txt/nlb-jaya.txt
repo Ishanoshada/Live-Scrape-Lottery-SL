@@ -406,3 +406,5 @@ Draw,Date,Letter,Numbers...
 0652,Friday November 27, 2026,D,6,6,3,3
 0653,Saturday November 28, 2026,Q,6,7,0,7
 0654,Sunday November 29, 2026,R,6,2,2,5
+0655,Monday November 30, 2026,T,4,1,9,8
+0656,Tuesday December 01, 2026,P,1,1,5,6

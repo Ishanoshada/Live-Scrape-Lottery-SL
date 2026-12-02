@@ -48,3 +48,5 @@ Draw,Date,Letter,Numbers...
 0047,Friday November 27, 2026,T,3,6,2,8
 0048,Saturday November 28, 2026,Q,5,4,3,4
 0049,Sunday November 29, 2026,E,3,0,1,1
+0050,Monday November 30, 2026,F,9,8,0,7
+0051,Tuesday December 01, 2026,L,9,4,8,2

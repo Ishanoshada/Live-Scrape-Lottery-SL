@@ -408,3 +408,5 @@ Draw,Date,Letter,Numbers...
 0959,Friday November 27, 2026,G,5,3,5,5,3,5,5,5,3
 0960,Saturday November 28, 2026,R,9,3,6,9,3,4,6,9,3
 0961,Sunday November 29, 2026,P,7,5,1,7,5,8,1,7,5
+0962,Monday November 30, 2026,N,4,4,6,4,4,2,6,4,4
+0963,Tuesday December 01, 2026,O,1,5,9,1,5,0,9,1,5
