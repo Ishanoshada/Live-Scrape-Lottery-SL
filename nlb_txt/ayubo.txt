@@ -50,3 +50,7 @@ Draw,Date,Letter,Numbers...
 0049,Sunday November 29, 2026,E,3,0,1,1
 0050,Monday November 30, 2026,F,9,8,0,7
 0051,Tuesday December 01, 2026,L,9,4,8,2
+0052,Wednesday December 02, 2026,J,1,0,4,6
+0053,Thursday December 03, 2026,Y,1,0,0,3
+0054,Friday December 04, 2026,M,5,8,4,8
+0055,Saturday December 05, 2026,U,9,0,4,1

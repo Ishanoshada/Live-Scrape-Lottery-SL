@@ -417,3 +417,7 @@ Draw,Date,Letter,Numbers...
 6386,Sunday November 29, 2026,P,6,1,8,1,7,5
 6387,Monday November 30, 2026,N,7,4,2,6,4,4
 6388,Tuesday December 01, 2026,O,8,7,0,9,1,5
+6389,Wednesday December 02, 2026,F,3,8,9,1,0,9
+6390,Thursday December 03, 2026,U,5,5,7,2,6,7
+6391,Friday December 04, 2026,P,4,2,3,3,2,9,18,9,1,8,4,6,2,1,1,8,9,1,4,7,8,8,6,1,2,9,6,9,6
+6392,Saturday December 05, 2026,D,3,5,5,1,1,4

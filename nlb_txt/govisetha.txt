@@ -417,3 +417,7 @@ Draw,Date,Letter,Numbers...
 4628,Sunday November 29, 2026,I,42,50,64,76
 4629,Monday November 30, 2026,Q,30,54,57,71
 4630,Tuesday December 01, 2026,E,16,34,60,75
+4631,Wednesday December 02, 2026,X,04,43,48,57
+4632,Thursday December 03, 2026,W,46,47,61,62
+4633,Friday December 04, 2026,X,12,14,34,60
+4634,Saturday December 05, 2026,U,13,15,35,41

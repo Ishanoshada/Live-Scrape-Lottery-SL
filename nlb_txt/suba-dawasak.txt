@@ -415,3 +415,9 @@ Draw,Date,Letter,Numbers...
 0500,Friday November 27, 2026,,27,28,50,0,2,9,8,2,9,8
 0501,Saturday November 28, 2026,,15,26,67,4,1,2,1,1,2,1
 0502,Sunday November 29, 2026,,24,60,67,9,7,1,6,7,1,6
+0503,Monday November 30, 2026,,48,61,62,1,7,5,4,7,5,4
+0504,Tuesday December 01, 2026,,13,24,58,7,3,5,5,3,5,5
+0505,Wednesday December 02, 2026,,53,60,62,5,9,7,5,9,7,5
+0506,Thursday December 03, 2026,,06,21,59,3,3,1,9,3,1,9
+0507,Friday December 04, 2026,,31,32,42,6,7,6,0,7,6,0
+0508,Saturday December 05, 2026,,06,25,55,9,3,8,4,3,8,4
