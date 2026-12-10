@@ -421,3 +421,7 @@ Draw,Date,Letter,Numbers...
 4632,Thursday December 03, 2026,W,46,47,61,62
 4633,Friday December 04, 2026,X,12,14,34,60
 4634,Saturday December 05, 2026,U,13,15,35,41
+4635,Sunday December 06, 2026,Q,9,57,60,67
+4636,Monday December 07, 2026,J,14,47,51,73
+4637,Tuesday December 08, 2026,A,37,60,64,73
+4638,Wednesday December 09, 2026,G,12,38,43,66

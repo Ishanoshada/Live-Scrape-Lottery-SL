@@ -1125,3 +1125,7 @@ Draw,Date,Letter,Numbers...
 1194,2026-Dec-03 Thursday,,23,28,42
 1195,2026-Dec-04 Friday,,08,15,48
 1196,2026-Dec-05 Saturday,,07,47,49
+1197,2026-Dec-06 Sunday,,01,38,43
+1198,2026-Dec-07 Monday,,08,12,32
+1199,2026-Dec-08 Tuesday,,02,09,19
+1200,2026-Dec-09 Wednesday,,04,38,46

@@ -422,3 +422,7 @@ Draw,Date,Letter,Numbers...
 2420,Thursday December 03, 2026,W,05,17,52,60
 2421,Friday December 04, 2026,U,1,13,27,39
 2422,Saturday December 05, 2026,I,15,36,38,69
+2423,Sunday December 06, 2026,D,22,27,41,65
+2424,Monday December 07, 2026,A,07,20,53,76
+2425,Tuesday December 08, 2026,J,42,51,54,60
+2426,Wednesday December 09, 2026,G,19,25,34,81

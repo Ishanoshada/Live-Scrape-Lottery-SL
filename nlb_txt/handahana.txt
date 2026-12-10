@@ -421,3 +421,7 @@ Draw,Date,Letter,Numbers...
 1699,Thursday December 03, 2026,,11,12,32,56
 1700,Friday December 04, 2026,,12,38,51,61
 1701,Saturday December 05, 2026,,06,16,52,61
+1702,Sunday December 06, 2026,,26,39,49,60
+1703,Monday December 07, 2026,,02,36,39,48
+1704,Tuesday December 08, 2026,,40,47,50,55
+1705,Wednesday December 09, 2026,,24,39,50,58

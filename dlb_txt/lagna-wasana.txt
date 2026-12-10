@@ -1947,3 +1947,7 @@ Draw,Date,Letter,Numbers...
 5076,2026-Dec-03 Thursday,,30,49,50,55
 5077,2026-Dec-04 Friday,,15,17,18,23
 5078,2026-Dec-05 Saturday,,38,53,55,62
+5079,2026-Dec-06 Sunday,,04,22,54,57
+5080,2026-Dec-07 Monday,,22,30,42,43
+5081,2026-Dec-08 Tuesday,,07,33,50,52
+5082,2026-Dec-09 Wednesday,,12,19,32,62

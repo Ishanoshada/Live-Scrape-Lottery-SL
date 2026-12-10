@@ -421,3 +421,7 @@ Draw,Date,Letter,Numbers...
 2738,Thursday December 03, 2026,C,15,25,35,46,54
 2739,Friday December 04, 2026,T,26,21,31,70,75
 2740,Saturday December 05, 2026,S,16,13,41,73,78
+2741,Sunday December 06, 2026,R,23,10,43,51,76
+2742,Monday December 07, 2026,I,15,11,32,45,46
+2743,Tuesday December 08, 2026,J,16,12,25,27,43
+2744,Wednesday December 09, 2026,V,14,29,39,58,67

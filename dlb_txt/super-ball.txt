@@ -1941,3 +1941,7 @@ Draw,Date,Letter,Numbers...
 3364,2026-Dec-03 Thursday,Q,26,32,38,71
 3365,2026-Dec-04 Friday,V,43,46,47,50
 3366,2026-Dec-05 Saturday,E,14,29,41,72
+3367,2026-Dec-06 Sunday,O,02,22,25,63
+3368,2026-Dec-07 Monday,Z,01,04,24,80
+3369,2026-Dec-08 Tuesday,H,19,62,76,77
+3370,2026-Dec-09 Wednesday,X,09,59,75,79
