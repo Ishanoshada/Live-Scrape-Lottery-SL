@@ -58,3 +58,7 @@ Draw,Date,Letter,Numbers...
 0057,Monday December 07, 2026,I,9,3,7,4
 0058,Tuesday December 08, 2026,X,0,9,9,9
 0059,Wednesday December 09, 2026,Z,8,1,1,2
+0060,Thursday December 10, 2026,R,5,2,1,1
+0061,Friday December 11, 2026,K,6,2,0,3
+0062,Saturday December 12, 2026,Y,1,7,0,4
+0063,Sunday December 13, 2026,B,0,1,9,3

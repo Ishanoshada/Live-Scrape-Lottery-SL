@@ -1944,3 +1944,7 @@ Draw,Date,Letter,Numbers...
 3194,2026-Dec-07 Monday,Y,18,25,39,53
 3195,2026-Dec-08 Tuesday,S,53,54,57,70
 3196,2026-Dec-09 Wednesday,K,11,39,41,43
+3197,2026-Dec-10 Thursday,K,33,49,57,68
+3198,2026-Dec-11 Friday,O,06,20,42,62
+3199,2026-Dec-12 Saturday,Y,04,14,25,47
+3200,2026-Dec-13 Sunday,T,01,20,49,72

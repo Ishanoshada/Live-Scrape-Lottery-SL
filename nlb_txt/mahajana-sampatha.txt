@@ -425,3 +425,7 @@ Draw,Date,Letter,Numbers...
 6394,Monday December 07, 2026,X,2,4,4,4,0,4
 6395,Tuesday December 08, 2026,V,6,6,7,2,3,1
 6396,Wednesday December 09, 2026,J,6,1,2,7,6,2
+6397,Thursday December 10, 2026,C,6,0,4,3,1,4
+6398,Friday December 11, 2026,Z,2,0,0,6,5,0
+6399,Saturday December 12, 2026,J,4,7,2,3,7,2
+6400,Sunday December 13, 2026,E,3,7,4,8,7,4

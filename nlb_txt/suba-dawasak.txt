@@ -425,3 +425,7 @@ Draw,Date,Letter,Numbers...
 0510,Monday December 07, 2026,,13,18,32,6,4,4,8,4,4,8
 0511,Tuesday December 08, 2026,,23,24,39,5,7,6,5,7,6,5
 0512,Wednesday December 09, 2026,,03,31,56,7,0,6,3,0,6,3
+0513,Thursday December 10, 2026,,04,15,51,6,9,0,2,9,0,2
+0514,Friday December 11, 2026,,40,46,67,6,9,2,2,9,2,2
+0515,Saturday December 12, 2026,,21,27,63,3,1,4,0,1,4,0
+0516,Sunday December 13, 2026,,27,35,36,8,4,1,4,4,1,4

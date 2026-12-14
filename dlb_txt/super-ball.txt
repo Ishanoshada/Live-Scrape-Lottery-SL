@@ -1945,3 +1945,7 @@ Draw,Date,Letter,Numbers...
 3368,2026-Dec-07 Monday,Z,01,04,24,80
 3369,2026-Dec-08 Tuesday,H,19,62,76,77
 3370,2026-Dec-09 Wednesday,X,09,59,75,79
+3371,2026-Dec-10 Thursday,D,06,27,39,45
+3372,2026-Dec-11 Friday,L,03,53,56,67
+3373,2026-Dec-12 Saturday,J,01,44,55,76
+3374,2026-Dec-13 Sunday,J,41,52,63,74

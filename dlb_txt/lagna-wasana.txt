@@ -1951,3 +1951,7 @@ Draw,Date,Letter,Numbers...
 5080,2026-Dec-07 Monday,,22,30,42,43
 5081,2026-Dec-08 Tuesday,,07,33,50,52
 5082,2026-Dec-09 Wednesday,,12,19,32,62
+5083,2026-Dec-10 Thursday,,31,35,38,41
+5084,2026-Dec-11 Friday,,15,16,26,49
+5085,2026-Dec-12 Saturday,,05,15,32,38
+5086,2026-Dec-13 Sunday,,11,15,58,61
