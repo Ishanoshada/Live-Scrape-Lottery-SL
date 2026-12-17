@@ -422,3 +422,7 @@ Draw,Date,Letter,Numbers...
 0973,Friday December 11, 2026,Z,5,0,6,5,0,0,6,5,0
 0974,Saturday December 12, 2026,J,7,2,3,7,2,2,3,7,2
 0975,Sunday December 13, 2026,E,7,4,8,7,4,4,8,7,4
+0976,Monday December 14, 2026,V,8,5,7,8,5,5,7,8,5
+0977,Tuesday December 15, 2026,K,2,7,5,2,7,6,5,2,7
+0978,Wednesday December 16, 2026,Y,1,9,0,1,9,3,0,1,9
+0979,Thursday December 17, 2026,T,9,6,0,9,6,9,0,9,6

@@ -62,3 +62,7 @@ Draw,Date,Letter,Numbers...
 0061,Friday December 11, 2026,K,6,2,0,3
 0062,Saturday December 12, 2026,Y,1,7,0,4
 0063,Sunday December 13, 2026,B,0,1,9,3
+0064,Monday December 14, 2026,T,6,9,4,7
+0065,Tuesday December 15, 2026,Q,2,6,1,0
+0066,Wednesday December 16, 2026,R,3,8,4,3
+0067,Thursday December 17, 2026,Q,7,0,5,9

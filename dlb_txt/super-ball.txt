@@ -1949,3 +1949,7 @@ Draw,Date,Letter,Numbers...
 3372,2026-Dec-11 Friday,L,03,53,56,67
 3373,2026-Dec-12 Saturday,J,01,44,55,76
 3374,2026-Dec-13 Sunday,J,41,52,63,74
+3375,2026-Dec-14 Monday,K,03,14,20,64
+3376,2026-Dec-15 Tuesday,R,26,51,76,78
+3377,2026-Dec-16 Wednesday,L,04,25,78,79
+3378,2026-Dec-17 Thursday,A,06,16,68,76

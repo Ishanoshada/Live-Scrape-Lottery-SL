@@ -429,3 +429,7 @@ Draw,Date,Letter,Numbers...
 2746,Friday December 11, 2026,O,23,07,48,55,71
 2747,Saturday December 12, 2026,W,20,14,33,36,70
 2748,Sunday December 13, 2026,T,1,05,08,54,65
+2749,Monday December 14, 2026,E,10,26,28,30,66
+2750,Tuesday December 15, 2026,Q,20,15,49,51,57
+2751,Wednesday December 16, 2026,B,02,29,52,58,77
+2752,Thursday December 17, 2026,K,6,6,8,28,40
